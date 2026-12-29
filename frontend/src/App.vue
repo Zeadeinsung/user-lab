@@ -30,6 +30,7 @@ onMounted(load)
 <template>
   <main>
     <h1>用户管理</h1>
+    <p class="note">在此维护用户信息</p>
     <p v-if="error" role="alert">{{ error }}</p>
     <form @submit.prevent="save">
       <label>姓名 <input v-model.trim="form.name" maxlength="50" required></label>
@@ -48,6 +49,7 @@ onMounted(load)
 </template>
 <style scoped>
 main { max-width: 850px; margin: 2rem auto; font-family: sans-serif; }
+.note { color: #666; font-size: .9rem; margin: .2rem 0 1rem; }
 form { display: flex; flex-wrap: wrap; gap: .7rem; margin-bottom: 1rem; }
 table { border-collapse: collapse; width: 100%; }
 th, td { border: 1px solid #ccc; padding: .5rem; text-align: left; }
